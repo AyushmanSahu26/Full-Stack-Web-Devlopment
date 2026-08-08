@@ -1,0 +1,42 @@
+export const products = [
+  {
+    id: 1,
+    name: 'Smartphone X12',
+    category: 'Mobile',
+    price: 27999,
+    rating: 4.5,
+    description: 'Fast processor, bright display, great battery life.',
+  },
+  {
+    id: 2,
+    name: 'Wireless Earbuds',
+    category: 'Audio',
+    price: 2199,
+    rating: 4.3,
+    description: 'Comfortable fit, crisp sound, long playback.',
+  },
+  {
+    id: 3,
+    name: 'Gaming Laptop',
+    category: 'Computers',
+    price: 79999,
+    rating: 4.7,
+    description: 'High performance GPU, fast SSD, sleek design.',
+  },
+  {
+    id: 4,
+    name: 'Running Shoes',
+    category: 'Fashion',
+    price: 3299,
+    rating: 4.2,
+    description: 'Lightweight, breathable, ideal for daily runs.',
+  },
+  {
+    id: 5,
+    name: 'Smartwatch Pro',
+    category: 'Wearables',
+    price: 12499,
+    rating: 4.4,
+    description: 'Heart rate, notifications, fitness tracking.',
+  },
+]
